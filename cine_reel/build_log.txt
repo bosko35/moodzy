@@ -1,0 +1,577 @@
+[ +175 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +38 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +40 ms] Skipping pub get: version match.
+[  +20 ms] Found plugin app_links at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links-6.4.1\
+[   +5 ms] Found plugin app_links_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_linux-1.0.3\
+[   +5 ms] Found plugin app_links_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_web-1.0.4\
+[  +28 ms] Found plugin file_selector_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[   +2 ms] Found plugin file_selector_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+4\
+[   +3 ms] Found plugin file_selector_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[   +2 ms] Found plugin firebase_auth at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.4\
+[   +3 ms] Found plugin firebase_auth_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.2\
+[   +2 ms] Found plugin firebase_core at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.4.0\
+[   +3 ms] Found plugin firebase_core_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.4.0\
+[   +2 ms] Found plugin firebase_messaging at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-16.1.1\
+[   +3 ms] Found plugin firebase_messaging_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging_web-4.1.2\
+[   +9 ms] Found plugin flutter_local_notifications at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-19.5.0\
+[   +2 ms] Found plugin flutter_local_notifications_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_linux-6.0.0\
+[   +7 ms] Found plugin flutter_local_notifications_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_windows-1.0.3\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.31\
+[   +6 ms] Found plugin google_mobile_ads at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_mobile_ads-6.0.0\
+[   +1 ms] Found plugin google_sign_in at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +1 ms] Found plugin google_sign_in_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.1\
+[   +2 ms] Found plugin google_sign_in_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.1\
+[   +2 ms] Found plugin google_sign_in_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[   +1 ms] Found plugin gtk at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\gtk-2.1.0\
+[   +4 ms] Found plugin image_picker at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[   +1 ms] Found plugin image_picker_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\
+[   +1 ms] Found plugin image_picker_for_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.0\
+[   +1 ms] Found plugin image_picker_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13\
+[   +1 ms] Found plugin image_picker_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[   +1 ms] Found plugin image_picker_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[  +12 ms] Found plugin path_provider at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[        ] Found plugin path_provider_foundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin path_provider_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +4 ms] Found plugin purchases_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\purchases_flutter-9.10.8\
+[   +2 ms] Found plugin share_plus at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +2 ms] Found plugin sign_in_with_apple at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple-7.0.1\
+[   +1 ms] Found plugin sign_in_with_apple_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple_web-3.0.0\
+[   +1 ms] Found plugin sqflite at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[   +1 ms] Found plugin sqflite_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.1\
+[   +1 ms] Found plugin sqflite_darwin at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +6 ms] Found plugin url_launcher at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher-6.3.2\
+[        ] Found plugin url_launcher_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\
+[        ] Found plugin url_launcher_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_ios-6.3.4\
+[        ] Found plugin url_launcher_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.1\
+[        ] Found plugin url_launcher_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_macos-3.2.3\
+[   +1 ms] Found plugin url_launcher_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.1\
+[        ] Found plugin url_launcher_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.4\
+[   +4 ms] Found plugin video_player at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player-2.10.1\
+[        ] Found plugin video_player_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_android-2.8.15\
+[   +1 ms] Found plugin video_player_avfoundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_avfoundation-2.8.4\
+[   +1 ms] Found plugin video_player_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_web-2.4.0\
+[   +2 ms] Found plugin webview_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter-4.13.0\
+[        ] Found plugin webview_flutter_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_android-4.10.1\
+[   +1 ms] Found plugin webview_flutter_wkwebview at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_wkwebview-3.23.0\
+[  +35 ms] Found plugin app_links at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links-6.4.1\
+[   +1 ms] Found plugin app_links_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_linux-1.0.3\
+[   +2 ms] Found plugin app_links_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_web-1.0.4\
+[  +12 ms] Found plugin file_selector_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[        ] Found plugin file_selector_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+4\
+[   +1 ms] Found plugin file_selector_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[        ] Found plugin firebase_auth at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.4\
+[   +1 ms] Found plugin firebase_auth_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.2\
+[        ] Found plugin firebase_core at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.4.0\
+[   +1 ms] Found plugin firebase_core_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.4.0\
+[        ] Found plugin firebase_messaging at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-16.1.1\
+[   +1 ms] Found plugin firebase_messaging_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging_web-4.1.2\
+[   +3 ms] Found plugin flutter_local_notifications at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-19.5.0\
+[        ] Found plugin flutter_local_notifications_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_linux-6.0.0\
+[   +1 ms] Found plugin flutter_local_notifications_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_windows-1.0.3\
+[        ] Found plugin flutter_plugin_android_lifecycle at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.31\
+[   +3 ms] Found plugin google_mobile_ads at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_mobile_ads-6.0.0\
+[        ] Found plugin google_sign_in at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[        ] Found plugin google_sign_in_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.1\
+[        ] Found plugin google_sign_in_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.1\
+[   +1 ms] Found plugin google_sign_in_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[        ] Found plugin gtk at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\gtk-2.1.0\
+[   +2 ms] Found plugin image_picker at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[        ] Found plugin image_picker_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\
+[        ] Found plugin image_picker_for_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.0\
+[        ] Found plugin image_picker_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13\
+[   +1 ms] Found plugin image_picker_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[        ] Found plugin image_picker_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2\
+[   +1 ms] Found plugin image_picker_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[   +7 ms] Found plugin path_provider at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[        ] Found plugin path_provider_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[        ] Found plugin path_provider_foundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[        ] Found plugin path_provider_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +3 ms] Found plugin purchases_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\purchases_flutter-9.10.8\
+[   +1 ms] Found plugin share_plus at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +1 ms] Found plugin sign_in_with_apple at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple-7.0.1\
+[   +1 ms] Found plugin sign_in_with_apple_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple_web-3.0.0\
+[   +1 ms] Found plugin sqflite at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[        ] Found plugin sqflite_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.1\
+[   +1 ms] Found plugin sqflite_darwin at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +4 ms] Found plugin url_launcher at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher-6.3.2\
+[   +1 ms] Found plugin url_launcher_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\
+[        ] Found plugin url_launcher_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_ios-6.3.4\
+[        ] Found plugin url_launcher_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.1\
+[        ] Found plugin url_launcher_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_macos-3.2.3\
+[   +1 ms] Found plugin url_launcher_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.1\
+[        ] Found plugin url_launcher_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.4\
+[   +2 ms] Found plugin video_player at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player-2.10.1\
+[        ] Found plugin video_player_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_android-2.8.15\
+[        ] Found plugin video_player_avfoundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_avfoundation-2.8.4\
+[   +1 ms] Found plugin video_player_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_web-2.4.0\
+[   +1 ms] Found plugin webview_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter-4.13.0\
+[        ] Found plugin webview_flutter_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_android-4.10.1\
+[   +1 ms] Found plugin webview_flutter_wkwebview at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_wkwebview-3.23.0\
+[  +18 ms] Found plugin app_links at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links-6.4.1\
+[        ] Found plugin app_links_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_linux-1.0.3\
+[   +1 ms] Found plugin app_links_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_web-1.0.4\
+[   +9 ms] Found plugin file_selector_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[        ] Found plugin file_selector_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+4\
+[        ] Found plugin file_selector_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[        ] Found plugin firebase_auth at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.4\
+[   +1 ms] Found plugin firebase_auth_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.2\
+[        ] Found plugin firebase_core at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.4.0\
+[   +1 ms] Found plugin firebase_core_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.4.0\
+[        ] Found plugin firebase_messaging at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-16.1.1\
+[   +1 ms] Found plugin firebase_messaging_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging_web-4.1.2\
+[   +2 ms] Found plugin flutter_local_notifications at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-19.5.0\
+[        ] Found plugin flutter_local_notifications_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_linux-6.0.0\
+[        ] Found plugin flutter_local_notifications_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_windows-1.0.3\
+[        ] Found plugin flutter_plugin_android_lifecycle at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.31\
+[   +2 ms] Found plugin google_mobile_ads at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_mobile_ads-6.0.0\
+[        ] Found plugin google_sign_in at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[        ] Found plugin google_sign_in_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.1\
+[        ] Found plugin google_sign_in_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.1\
+[        ] Found plugin google_sign_in_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[        ] Found plugin gtk at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\gtk-2.1.0\
+[   +1 ms] Found plugin image_picker at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[        ] Found plugin image_picker_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\
+[        ] Found plugin image_picker_for_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.0\
+[        ] Found plugin image_picker_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13\
+[        ] Found plugin image_picker_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[        ] Found plugin image_picker_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2\
+[        ] Found plugin image_picker_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[   +7 ms] Found plugin path_provider at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[        ] Found plugin path_provider_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[        ] Found plugin path_provider_foundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[        ] Found plugin path_provider_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +2 ms] Found plugin purchases_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\purchases_flutter-9.10.8\
+[   +1 ms] Found plugin share_plus at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +1 ms] Found plugin sign_in_with_apple at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple-7.0.1\
+[   +1 ms] Found plugin sign_in_with_apple_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple_web-3.0.0\
+[   +1 ms] Found plugin sqflite at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[        ] Found plugin sqflite_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.1\
+[   +1 ms] Found plugin sqflite_darwin at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +4 ms] Found plugin url_launcher at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher-6.3.2\
+[   +1 ms] Found plugin url_launcher_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\
+[        ] Found plugin url_launcher_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_ios-6.3.4\
+[        ] Found plugin url_launcher_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.1\
+[        ] Found plugin url_launcher_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_macos-3.2.3\
+[   +1 ms] Found plugin url_launcher_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.1\
+[        ] Found plugin url_launcher_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.4\
+[   +2 ms] Found plugin video_player at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player-2.10.1\
+[        ] Found plugin video_player_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_android-2.8.15\
+[        ] Found plugin video_player_avfoundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_avfoundation-2.8.4\
+[   +1 ms] Found plugin video_player_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_web-2.4.0\
+[   +2 ms] Found plugin webview_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter-4.13.0\
+[        ] Found plugin webview_flutter_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_android-4.10.1\
+[   +1 ms] Found plugin webview_flutter_wkwebview at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_wkwebview-3.23.0\
+[  +11 ms] Generating C:\Users\Egeha\Desktop\moodzy\cine_reel\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[  +76 ms] Found plugin app_links at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links-6.4.1\
+[        ] Found plugin app_links_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_linux-1.0.3\
+[   +1 ms] Found plugin app_links_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\app_links_web-1.0.4\
+[  +11 ms] Found plugin file_selector_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[        ] Found plugin file_selector_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+4\
+[   +1 ms] Found plugin file_selector_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[        ] Found plugin firebase_auth at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.4\
+[   +1 ms] Found plugin firebase_auth_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.2\
+[        ] Found plugin firebase_core at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.4.0\
+[        ] Found plugin firebase_core_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.4.0\
+[        ] Found plugin firebase_messaging at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-16.1.1\
+[   +1 ms] Found plugin firebase_messaging_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging_web-4.1.2\
+[  +28 ms] Found plugin flutter_local_notifications at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-19.5.0\
+[        ] Found plugin flutter_local_notifications_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_linux-6.0.0\
+[   +2 ms] Found plugin flutter_local_notifications_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_windows-1.0.3\
+[        ] Found plugin flutter_plugin_android_lifecycle at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.31\
+[   +3 ms] Found plugin google_mobile_ads at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_mobile_ads-6.0.0\
+[        ] Found plugin google_sign_in at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[        ] Found plugin google_sign_in_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.1\
+[        ] Found plugin google_sign_in_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.1\
+[   +1 ms] Found plugin google_sign_in_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[        ] Found plugin gtk at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\gtk-2.1.0\
+[   +2 ms] Found plugin image_picker at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.2.1\
+[        ] Found plugin image_picker_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+1\
+[        ] Found plugin image_picker_for_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.1.0\
+[        ] Found plugin image_picker_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.13\
+[        ] Found plugin image_picker_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.2\
+[        ] Found plugin image_picker_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.2\
+[   +1 ms] Found plugin image_picker_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.2\
+[  +12 ms] Found plugin path_provider at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +4 ms] Found plugin purchases_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\purchases_flutter-9.10.8\
+[   +2 ms] Found plugin share_plus at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-12.0.1\
+[   +3 ms] Found plugin sign_in_with_apple at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple-7.0.1\
+[   +1 ms] Found plugin sign_in_with_apple_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sign_in_with_apple_web-3.0.0\
+[   +2 ms] Found plugin sqflite at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite-2.4.2\
+[  +28 ms] Found plugin sqflite_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.1\
+[  +10 ms] Found plugin sqflite_darwin at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_darwin-2.4.2\
+[   +6 ms] Found plugin url_launcher at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher-6.3.2\
+[   +1 ms] Found plugin url_launcher_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.20\
+[        ] Found plugin url_launcher_ios at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_ios-6.3.4\
+[        ] Found plugin url_launcher_linux at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_linux-3.2.1\
+[        ] Found plugin url_launcher_macos at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_macos-3.2.3\
+[   +1 ms] Found plugin url_launcher_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_web-2.4.1\
+[        ] Found plugin url_launcher_windows at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_windows-3.1.4\
+[   +3 ms] Found plugin video_player at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player-2.10.1\
+[        ] Found plugin video_player_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_android-2.8.15\
+[        ] Found plugin video_player_avfoundation at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_avfoundation-2.8.4\
+[   +1 ms] Found plugin video_player_web at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_web-2.4.0\
+[   +2 ms] Found plugin webview_flutter at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter-4.13.0\
+[        ] Found plugin webview_flutter_android at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_android-4.10.1\
+[   +1 ms] Found plugin webview_flutter_wkwebview at C:\Users\Egeha\AppData\Local\Pub\Cache\hosted\pub.dev\webview_flutter_wkwebview-3.23.0\
+[   +5 ms] generated_plugin_registrant.dart not found. Skipping.
+[        ] Compiling lib\main.dart for the Web...
+[   +2 ms] Initializing file store
+[        ] Done initializing file store
+[  +21 ms] Skipping target: web_entrypoint
+[        ] Skipping target: gen_localizations
+[   +1 ms] invalidated build due to missing files: C:\Users\Egeha\Desktop\moodzy\cine_reel\web\*\index.html, C:\Users\Egeha\Desktop\moodzy\cine_reel\web\flutter_bootstrap.js
+[        ] web_templated_files: Starting due to {InvalidatedReasonKind.outputMissing: The following outputs were missing: C:\Users\Egeha\Desktop\moodzy\cine_reel\build\web\*\index.html, InvalidatedReasonKind.inputMissing: The following inputs were missing: C:\Users\Egeha\Desktop\moodzy\cine_reel\web\*\index.html,C:\Users\Egeha\Desktop\moodzy\cine_reel\web\flutter_bootstrap.js}
+[   +1 ms] web_static_assets: Starting due to {InvalidatedReasonKind.outputMissing: The following outputs were missing: C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\flutter.js,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\canvaskit.js,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\canvaskit.js.symbols,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\canvaskit.wasm,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\chromium\canvaskit.js,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\chromium\canvaskit.js.symbols,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\chromium\canvaskit.wasm,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\skwasm.js,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\skwasm.js.symbols,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\skwasm.wasm,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\skwasm_st.js,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\skwasm_st.js.symbols,C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\canvaskit\skwasm_st.wasm}
+[ +316 ms] dart2js: Starting due to {}
+[   +3 ms] executing: C:\Users\Egeha\Desktop\brainrotquiz\flutter\bin\cache\dart-sdk\bin\dart.exe compile js --platform-binaries=C:\Users\Egeha\Desktop\brainrotquiz\flutter\bin\cache\flutter_web_sdk\kernel --invoker=flutter_tool -Ddart.vm.product=true -DFLUTTER_WEB_USE_SKIA=true -DFLUTTER_WEB_USE_SKWASM=false -DFLUTTER_WEB_CANVASKIT_URL=https://www.gstatic.com/flutter-canvaskit/cf56914b326edb0ccb123ffdc60f00060bd513fa/ --native-null-assertions --no-source-maps -o C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\app.dill --packages=C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\package_config.json --cfe-only C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\main.dart
+[        ] web_static_assets: Complete
+[  +26 ms] web_templated_files: Complete
+[+9217 ms] lib/screens/dashboard_screen/dashboard_screen.dart:117:39:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                     padding: EdgeInsetsGeometry.only(top: 15, bottom: 5),
+                                                 ^^^^
+           lib/screens/on_boarding_screen/on_boarding_screen.dart:107:35:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                 padding: EdgeInsetsGeometry.only(top: 20),
+                                             ^^^^
+           lib/common/helpers/top_bar.dart:35:41:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                       padding: EdgeInsetsGeometry.all(5),
+                                                   ^^^
+           lib/screens/home_screen/home_screen.dart:47:43:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                         padding: EdgeInsetsGeometry.only(bottom: 50),
+                                                     ^^^^
+           lib/screens/wallet_screen/wallet_screen.dart:107:61:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                           padding: EdgeInsetsGeometry.only(bottom: 10),
+                                                                       ^^^^
+           lib/common/helpers/my_back_button.dart:20:37:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                   padding: EdgeInsetsGeometry.all(padding),
+                                               ^^^
+           lib/screens/drama_screen/drama_screen.dart:200:73:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                                       padding: EdgeInsetsGeometry.only(right: 10),
+                                                                                   ^^^^
+           lib/screens/subscription_screen/subscription_screen.dart:86:55:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                     padding: EdgeInsetsGeometry.only(bottom: 10),
+                                                                 ^^^^
+           lib/screens/subscription_screen/subscription_screen.dart:296:35:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                 padding: EdgeInsetsGeometry.only(left: 60, right: 30, bottom: 10),
+                                             ^^^^
+           lib/screens/search_screen/search_screen.dart:85:41:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                       padding: EdgeInsetsGeometry.all(5),
+                                                   ^^^
+           lib/screens/home_screen/home_categories_sections.dart:39:49:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                               padding: EdgeInsetsGeometry.only(right: 10),
+                                                           ^^^^
+           lib/screens/home_screen/home_continue_watching_section.dart:42:51:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                 padding: EdgeInsetsGeometry.only(right: 10),
+                                                             ^^^^
+           lib/screens/home_screen/home_new_release_sections.dart:26:45:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                           padding: EdgeInsetsGeometry.only(right: 10),
+                                                       ^^^^
+           lib/screens/library_screen/widget/categories_section.dart:36:47:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                             padding: EdgeInsetsGeometry.all(10),
+                                                         ^^^
+           lib/screens/manage_profile_screen/manage_profile_screen.dart:105:44:
+           Error: Member not found: 'bottomCenter'.
+                         alignment: AlignmentGeometry.bottomCenter,
+                                                      ^^^^^^^^^^^^
+           lib/screens/wallet_screen/wallet_sheet.dart:125:57:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                       padding: EdgeInsetsGeometry.only(bottom: 10),
+                                                                   ^^^^
+           lib/screens/wallet_screen/wallet_sheet.dart:268:42:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                         margin: EdgeInsetsGeometry.only(bottom: 5),
+                                                    ^^^^
+           lib/screens/episodes_sheet/episode_card_list.dart:58:55:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                                     padding: EdgeInsetsGeometry.all(5),
+                                                                 ^^^
+           lib/screens/home_screen/home_heading.dart:17:41:
+           Error: Couldn't find constructor 'EdgeInsetsGeometry.all'.
+                 padding: const EdgeInsetsGeometry.all(10).add(EdgeInsetsGeometry.only(top: 10, bottom: 2)),
+                                                   ^^^
+           lib/screens/home_screen/home_heading.dart:17:72:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                 padding: const EdgeInsetsGeometry.all(10).add(EdgeInsetsGeometry.only(top: 10, bottom: 2)),
+                                                                                  ^^^^
+           lib/common/helpers/xmark_button.dart:26:36:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                   margin: EdgeInsetsGeometry.all(10),
+                                              ^^^
+           lib/common/helpers/smart_list_view.dart:39:60:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                           padding: listPadding ?? EdgeInsetsGeometry.only(bottom: 100),
+                                                                      ^^^^
+           lib/common/helpers/smart_list_view.dart:47:52:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                   padding: listPadding ?? EdgeInsetsGeometry.only(bottom: 100),
+                                                              ^^^^
+           lib/screens/episodes_sheet/widget/episode_horizontal_card.dart:49:47:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                             padding: EdgeInsetsGeometry.only(bottom: 3),
+                                                         ^^^^
+           lib/screens/reel_screen/widget/reel_description_section.dart:24:35:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                 padding: EdgeInsetsGeometry.all(10),
+                                             ^^^
+           lib/screens/reel_screen/widget/reel_description_section.dart:65:44:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                             ).add(EdgeInsetsGeometry.only(left: 7)),
+                                                      ^^^^
+           lib/screens/episodes_sheet/episodes_sheet.dart:35:43:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                         padding: EdgeInsetsGeometry.all(5),
+                                                     ^^^
+           lib/screens/episodes_sheet/episodes_sheet.dart:94:45:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                           padding: EdgeInsetsGeometry.only(bottom: 3),
+                                                       ^^^^
+           lib/screens/report_screen/report_screen.dart:79:43:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                         padding: EdgeInsetsGeometry.only(top: 20),
+                                                     ^^^^
+           Error: Compilation failed.
+[   +2 ms] Persisting file store
+[   +1 ms] Done persisting file store
+[   +1 ms] Target dart2js failed: ProcessException: Process exited abnormally with exit code 1:
+           lib/screens/dashboard_screen/dashboard_screen.dart:117:39:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                     padding: EdgeInsetsGeometry.only(top: 15, bottom: 5),
+                                                 ^^^^
+           lib/screens/on_boarding_screen/on_boarding_screen.dart:107:35:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                 padding: EdgeInsetsGeometry.only(top: 20),
+                                             ^^^^
+           lib/common/helpers/top_bar.dart:35:41:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                       padding: EdgeInsetsGeometry.all(5),
+                                                   ^^^
+           lib/screens/home_screen/home_screen.dart:47:43:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                         padding: EdgeInsetsGeometry.only(bottom: 50),
+                                                     ^^^^
+           lib/screens/wallet_screen/wallet_screen.dart:107:61:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                           padding: EdgeInsetsGeometry.only(bottom: 10),
+                                                                       ^^^^
+           lib/common/helpers/my_back_button.dart:20:37:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                   padding: EdgeInsetsGeometry.all(padding),
+                                               ^^^
+           lib/screens/drama_screen/drama_screen.dart:200:73:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                                       padding: EdgeInsetsGeometry.only(right: 10),
+                                                                                   ^^^^
+           lib/screens/subscription_screen/subscription_screen.dart:86:55:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                     padding: EdgeInsetsGeometry.only(bottom: 10),
+                                                                 ^^^^
+           lib/screens/subscription_screen/subscription_screen.dart:296:35:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                 padding: EdgeInsetsGeometry.only(left: 60, right: 30, bottom: 10),
+                                             ^^^^
+           lib/screens/search_screen/search_screen.dart:85:41:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                       padding: EdgeInsetsGeometry.all(5),
+                                                   ^^^
+           lib/screens/home_screen/home_categories_sections.dart:39:49:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                               padding: EdgeInsetsGeometry.only(right: 10),
+                                                           ^^^^
+           lib/screens/home_screen/home_continue_watching_section.dart:42:51:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                 padding: EdgeInsetsGeometry.only(right: 10),
+                                                             ^^^^
+           lib/screens/home_screen/home_new_release_sections.dart:26:45:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                           padding: EdgeInsetsGeometry.only(right: 10),
+                                                       ^^^^
+           lib/screens/library_screen/widget/categories_section.dart:36:47:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                             padding: EdgeInsetsGeometry.all(10),
+                                                         ^^^
+           lib/screens/manage_profile_screen/manage_profile_screen.dart:105:44:
+           Error: Member not found: 'bottomCenter'.
+                         alignment: AlignmentGeometry.bottomCenter,
+                                                      ^^^^^^^^^^^^
+           lib/screens/wallet_screen/wallet_sheet.dart:125:57:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                                       padding: EdgeInsetsGeometry.only(bottom: 10),
+                                                                   ^^^^
+           lib/screens/wallet_screen/wallet_sheet.dart:268:42:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                         margin: EdgeInsetsGeometry.only(bottom: 5),
+                                                    ^^^^
+           lib/screens/episodes_sheet/episode_card_list.dart:58:55:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                                     padding: EdgeInsetsGeometry.all(5),
+                                                                 ^^^
+           lib/screens/home_screen/home_heading.dart:17:41:
+           Error: Couldn't find constructor 'EdgeInsetsGeometry.all'.
+                 padding: const EdgeInsetsGeometry.all(10).add(EdgeInsetsGeometry.only(top: 10, bottom: 2)),
+                                                   ^^^
+           lib/screens/home_screen/home_heading.dart:17:72:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                 padding: const EdgeInsetsGeometry.all(10).add(EdgeInsetsGeometry.only(top: 10, bottom: 2)),
+                                                                                  ^^^^
+           lib/common/helpers/xmark_button.dart:26:36:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                   margin: EdgeInsetsGeometry.all(10),
+                                              ^^^
+           lib/common/helpers/smart_list_view.dart:39:60:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                           padding: listPadding ?? EdgeInsetsGeometry.only(bottom: 100),
+                                                                      ^^^^
+           lib/common/helpers/smart_list_view.dart:47:52:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                   padding: listPadding ?? EdgeInsetsGeometry.only(bottom: 100),
+                                                              ^^^^
+           lib/screens/episodes_sheet/widget/episode_horizontal_card.dart:49:47:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                             padding: EdgeInsetsGeometry.only(bottom: 3),
+                                                         ^^^^
+           lib/screens/reel_screen/widget/reel_description_section.dart:24:35:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                 padding: EdgeInsetsGeometry.all(10),
+                                             ^^^
+           lib/screens/reel_screen/widget/reel_description_section.dart:65:44:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                             ).add(EdgeInsetsGeometry.only(left: 7)),
+                                                      ^^^^
+           lib/screens/episodes_sheet/episodes_sheet.dart:35:43:
+           Error: Member not found: 'EdgeInsetsGeometry.all'.
+                         padding: EdgeInsetsGeometry.all(5),
+                                                     ^^^
+           lib/screens/episodes_sheet/episodes_sheet.dart:94:45:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                           padding: EdgeInsetsGeometry.only(bottom: 3),
+                                                       ^^^^
+           lib/screens/report_screen/report_screen.dart:79:43:
+           Error: Member not found: 'EdgeInsetsGeometry.only'.
+                         padding: EdgeInsetsGeometry.only(top: 20),
+                                                     ^^^^
+           Error: Compilation failed.
+             Command: C:\Users\Egeha\Desktop\brainrotquiz\flutter\bin\cache\dart-sdk\bin\dart.exe compile js --platform-binaries=C:\Users\Egeha\Desktop\brainrotquiz\flutter\bin\cache\flutter_web_sdk\kernel --invoker=flutter_tool -Ddart.vm.product=true -DFLUTTER_WEB_USE_SKIA=true -DFLUTTER_WEB_USE_SKWASM=false -DFLUTTER_WEB_CANVASKIT_URL=https://www.gstatic.com/flutter-canvaskit/cf56914b326edb0ccb123ffdc60f00060bd513fa/ --native-null-assertions --no-source-maps -o C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\app.dill --packages=C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\package_config.json --cfe-only C:\Users\Egeha\Desktop\moodzy\cine_reel\.dart_tool\flutter_build\625d44051f0c3bed6aeff2668980d0f1\main.dart
+           #0      RunResult.throwException (package:flutter_tools/src/base/process.dart:118:5)
+           #1      _DefaultProcessUtils.run (package:flutter_tools/src/base/process.dart:344:19)
+           <asynchronous suspension>
+           #2      Dart2JSTarget.build (package:flutter_tools/src/build_system/targets/web.dart:201:5)
+           <asynchronous suspension>
+           #3      _BuildInstance._invokeInternal (package:flutter_tools/src/build_system/build_system.dart:876:9)
+           <asynchronous suspension>
+           #4      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+           <asynchronous suspension>
+           #5      _BuildInstance.invokeTarget (package:flutter_tools/src/build_system/build_system.dart:814:32)
+           <asynchronous suspension>
+           #6      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+           <asynchronous suspension>
+           #7      _BuildInstance.invokeTarget (package:flutter_tools/src/build_system/build_system.dart:814:32)
+           <asynchronous suspension>
+           #8      FlutterBuildSystem.build (package:flutter_tools/src/build_system/build_system.dart:637:16)
+           <asynchronous suspension>
+           #9      WebBuilder.buildWeb (package:flutter_tools/src/web/compile.dart:93:34)
+           <asynchronous suspension>
+           #10     BuildWebCommand.runCommand (package:flutter_tools/src/commands/build_web.dart:253:5)
+           <asynchronous suspension>
+           #11     FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1558:27)
+           <asynchronous suspension>
+           #12     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #13     CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #14     FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:496:9)
+           <asynchronous suspension>
+           #15     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #16     FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:431:5)
+           <asynchronous suspension>
+           #17     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:98:11)
+           <asynchronous suspension>
+           #18     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #19     main (package:flutter_tools/executable.dart:99:3)
+           <asynchronous suspension>
+
+[   +6 ms] Compiling lib\main.dart for the Web... (completed in 9,6s)
+[        ] "flutter web" took 10.394ms.
+[  +47 ms] Error: Failed to compile application for the Web.
+[        ] 
+           #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+           #1      WebBuilder.buildWeb (package:flutter_tools/src/web/compile.dart:135:7)
+           <asynchronous suspension>
+           #2      BuildWebCommand.runCommand (package:flutter_tools/src/commands/build_web.dart:253:5)
+           <asynchronous suspension>
+           #3      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1558:27)
+           <asynchronous suspension>
+           #4      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #5      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #6      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:496:9)
+           <asynchronous suspension>
+           #7      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #8      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:431:5)
+           <asynchronous suspension>
+           #9      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:98:11)
+           <asynchronous suspension>
+           #10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #11     main (package:flutter_tools/executable.dart:99:3)
+           <asynchronous suspension>
+
+
+[        ] Running 1 shutdown hook
+[   +1 ms] Shutdown hooks complete
+[ +169 ms] exiting with code 1

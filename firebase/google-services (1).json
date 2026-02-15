@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613432966305",
+    "project_id": "moodzy-app",
+    "storage_bucket": "moodzy-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613432966305:android:2264163a7844f5c84ec4e0",
+        "android_client_info": {
+          "package_name": "com.moodzy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzPplNJkh4pRGr8xHGiGV801fq_WlL7S4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
